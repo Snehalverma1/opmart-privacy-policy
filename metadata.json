@@ -1,0 +1,6 @@
+{
+  "name": "OP Mart — Privacy Policy",
+  "description": "Official Privacy Policy for OP Mart detailing how customer information is collected, used, and protected.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
